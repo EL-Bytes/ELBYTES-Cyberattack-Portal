@@ -1,0 +1,187 @@
+<mxfile host="app.diagrams.net">
+  <diagram id="P88rBWtwrPokwVAHhrnN" name="Page-1">
+    <mxGraphModel dx="1569" dy="818" grid="0" gridSize="10" guides="1" tooltips="1" connect="1" arrows="1" fold="1" page="0" pageScale="1" pageWidth="1169" pageHeight="827" math="0" shadow="0">
+      <root>
+        <mxCell id="0" />
+        <mxCell id="1" parent="0" />
+        <mxCell id="admin_hdr" parent="1" style="swimlane;startSize=30;fillColor=#dae8fc;strokeColor=#6c8ebf;fontStyle=1;fontSize=13;" value="ADMIN" vertex="1">
+          <mxGeometry height="200" width="200" x="270" y="110" as="geometry" />
+        </mxCell>
+        <mxCell id="admin_id" parent="admin_hdr" style="text;html=1;align=left;verticalAlign=middle;spacingLeft=4;fontSize=11;" value="PK  id (INT)" vertex="1">
+          <mxGeometry height="28" width="200" y="30" as="geometry" />
+        </mxCell>
+        <mxCell id="admin_name" parent="admin_hdr" style="text;html=1;align=left;verticalAlign=middle;spacingLeft=4;fontSize=11;" value="     name (VARCHAR)" vertex="1">
+          <mxGeometry height="28" width="200" y="58" as="geometry" />
+        </mxCell>
+        <mxCell id="admin_email" parent="admin_hdr" style="text;html=1;align=left;verticalAlign=middle;spacingLeft=4;fontSize=11;" value="     email (VARCHAR)" vertex="1">
+          <mxGeometry height="28" width="200" y="86" as="geometry" />
+        </mxCell>
+        <mxCell id="admin_pass" parent="admin_hdr" style="text;html=1;align=left;verticalAlign=middle;spacingLeft=4;fontSize=11;" value="     password (VARCHAR)" vertex="1">
+          <mxGeometry height="28" width="200" y="114" as="geometry" />
+        </mxCell>
+        <mxCell id="admin_cat" parent="admin_hdr" style="text;html=1;align=left;verticalAlign=middle;spacingLeft=4;fontSize=11;" value="     created_at (TIMESTAMP)" vertex="1">
+          <mxGeometry height="28" width="200" y="142" as="geometry" />
+        </mxCell>
+        <mxCell id="users_hdr" parent="1" style="swimlane;startSize=30;fillColor=#d5e8d4;strokeColor=#82b366;fontStyle=1;fontSize=13;" value="USERS" vertex="1">
+          <mxGeometry height="230" width="200" x="270" y="370" as="geometry" />
+        </mxCell>
+        <mxCell id="users_id" parent="users_hdr" style="text;html=1;align=left;verticalAlign=middle;spacingLeft=4;fontSize=11;" value="PK  id (INT)" vertex="1">
+          <mxGeometry height="28" width="200" y="30" as="geometry" />
+        </mxCell>
+        <mxCell id="users_name" parent="users_hdr" style="text;html=1;align=left;verticalAlign=middle;spacingLeft=4;fontSize=11;" value="     name (VARCHAR)" vertex="1">
+          <mxGeometry height="28" width="200" y="58" as="geometry" />
+        </mxCell>
+        <mxCell id="users_email" parent="users_hdr" style="text;html=1;align=left;verticalAlign=middle;spacingLeft=4;fontSize=11;" value="     email (VARCHAR)" vertex="1">
+          <mxGeometry height="28" width="200" y="86" as="geometry" />
+        </mxCell>
+        <mxCell id="users_pass" parent="users_hdr" style="text;html=1;align=left;verticalAlign=middle;spacingLeft=4;fontSize=11;" value="     password (VARCHAR)" vertex="1">
+          <mxGeometry height="28" width="200" y="114" as="geometry" />
+        </mxCell>
+        <mxCell id="users_creat" parent="users_hdr" style="text;html=1;align=left;verticalAlign=middle;spacingLeft=4;fontSize=11;" value="     created_at (TIMESTAMP)" vertex="1">
+          <mxGeometry height="28" width="200" y="142" as="geometry" />
+        </mxCell>
+        <mxCell id="users_upd" parent="users_hdr" style="text;html=1;align=left;verticalAlign=middle;spacingLeft=4;fontSize=11;" value="     updated_at (TIMESTAMP)" vertex="1">
+          <mxGeometry height="28" width="200" y="170" as="geometry" />
+        </mxCell>
+        <mxCell id="attacks_hdr" parent="1" style="swimlane;startSize=30;fillColor=#fff2cc;strokeColor=#d6b656;fontStyle=1;fontSize=13;" value="ATTACKS" vertex="1">
+          <mxGeometry height="340" width="230" x="650" y="210" as="geometry" />
+        </mxCell>
+        <mxCell id="atk_id" parent="attacks_hdr" style="text;html=1;align=left;verticalAlign=middle;spacingLeft=4;fontSize=11;" value="PK  id (INT)" vertex="1">
+          <mxGeometry height="28" width="230" y="30" as="geometry" />
+        </mxCell>
+        <mxCell id="atk_adm" parent="attacks_hdr" style="text;html=1;align=left;verticalAlign=middle;spacingLeft=4;fontSize=11;fontStyle=2;" value="FK  admin_id (INT)" vertex="1">
+          <mxGeometry height="28" width="230" y="58" as="geometry" />
+        </mxCell>
+        <mxCell id="atk_cat" parent="attacks_hdr" style="text;html=1;align=left;verticalAlign=middle;spacingLeft=4;fontSize=11;fontStyle=2;" value="FK  category_id (INT)" vertex="1">
+          <mxGeometry height="28" width="230" y="86" as="geometry" />
+        </mxCell>
+        <mxCell id="atk_type" parent="attacks_hdr" style="text;html=1;align=left;verticalAlign=middle;spacingLeft=4;fontSize=11;" value="     attack_type (VARCHAR)" vertex="1">
+          <mxGeometry height="28" width="230" y="114" as="geometry" />
+        </mxCell>
+        <mxCell id="atk_sev" parent="attacks_hdr" style="text;html=1;align=left;verticalAlign=middle;spacingLeft=4;fontSize=11;" value="     severity (VARCHAR)" vertex="1">
+          <mxGeometry height="28" width="230" y="142" as="geometry" />
+        </mxCell>
+        <mxCell id="atk_desc" parent="attacks_hdr" style="text;html=1;align=left;verticalAlign=middle;spacingLeft=4;fontSize=11;" value="     description (TEXT)" vertex="1">
+          <mxGeometry height="28" width="230" y="170" as="geometry" />
+        </mxCell>
+        <mxCell id="atk_date" parent="attacks_hdr" style="text;html=1;align=left;verticalAlign=middle;spacingLeft=4;fontSize=11;" value="     attack_date (DATE)" vertex="1">
+          <mxGeometry height="28" width="230" y="198" as="geometry" />
+        </mxCell>
+        <mxCell id="atk_res" parent="attacks_hdr" style="text;html=1;align=left;verticalAlign=middle;spacingLeft=4;fontSize=11;" value="     resolve_date (DATE)" vertex="1">
+          <mxGeometry height="28" width="230" y="226" as="geometry" />
+        </mxCell>
+        <mxCell id="atk_creat" parent="attacks_hdr" style="text;html=1;align=left;verticalAlign=middle;spacingLeft=4;fontSize=11;" value="     created_at (TIMESTAMP)" vertex="1">
+          <mxGeometry height="28" width="230" y="254" as="geometry" />
+        </mxCell>
+        <mxCell id="atk_upd" parent="attacks_hdr" style="text;html=1;align=left;verticalAlign=middle;spacingLeft=4;fontSize=11;" value="     updated_at (TIMESTAMP)" vertex="1">
+          <mxGeometry height="28" width="230" y="282" as="geometry" />
+        </mxCell>
+        <mxCell id="cat_hdr" parent="1" style="swimlane;startSize=30;fillColor=#f8cecc;strokeColor=#b85450;fontStyle=1;fontSize=13;" value="ATTACK_CATEGORIES" vertex="1">
+          <mxGeometry height="200" width="230" x="1010" y="110" as="geometry" />
+        </mxCell>
+        <mxCell id="cat_id" parent="cat_hdr" style="text;html=1;align=left;verticalAlign=middle;spacingLeft=4;fontSize=11;" value="PK  id (INT)" vertex="1">
+          <mxGeometry height="28" width="230" y="30" as="geometry" />
+        </mxCell>
+        <mxCell id="cat_name" parent="cat_hdr" style="text;html=1;align=left;verticalAlign=middle;spacingLeft=4;fontSize=11;" value="     category_name (VARCHAR)" vertex="1">
+          <mxGeometry height="28" width="230" y="58" as="geometry" />
+        </mxCell>
+        <mxCell id="cat_desc" parent="cat_hdr" style="text;html=1;align=left;verticalAlign=middle;spacingLeft=4;fontSize=11;" value="     description (TEXT)" vertex="1">
+          <mxGeometry height="28" width="230" y="86" as="geometry" />
+        </mxCell>
+        <mxCell id="cat_creat" parent="cat_hdr" style="text;html=1;align=left;verticalAlign=middle;spacingLeft=4;fontSize=11;" value="     created_at (TIMESTAMP)" vertex="1">
+          <mxGeometry height="28" width="230" y="114" as="geometry" />
+        </mxCell>
+        <mxCell id="cat_upd" parent="cat_hdr" style="text;html=1;align=left;verticalAlign=middle;spacingLeft=4;fontSize=11;" value="     updated_at (TIMESTAMP)" vertex="1">
+          <mxGeometry height="28" width="230" y="142" as="geometry" />
+        </mxCell>
+        <mxCell id="dash_hdr" parent="1" style="swimlane;startSize=30;fillColor=#dae8fc;strokeColor=#6c8ebf;fontStyle=1;fontSize=13;" value="DASHBOARD" vertex="1">
+          <mxGeometry height="230" width="230" x="650" y="610" as="geometry" />
+        </mxCell>
+        <mxCell id="dash_id" parent="dash_hdr" style="text;html=1;align=left;verticalAlign=middle;spacingLeft=4;fontSize=11;" value="PK  id (INT)" vertex="1">
+          <mxGeometry height="28" width="230" y="30" as="geometry" />
+        </mxCell>
+        <mxCell id="dash_adm" parent="dash_hdr" style="text;html=1;align=left;verticalAlign=middle;spacingLeft=4;fontSize=11;fontStyle=2;" value="FK  admin_id (INT)" vertex="1">
+          <mxGeometry height="28" width="230" y="58" as="geometry" />
+        </mxCell>
+        <mxCell id="dash_tot" parent="dash_hdr" style="text;html=1;align=left;verticalAlign=middle;spacingLeft=4;fontSize=11;" value="     total_attacks (INT)" vertex="1">
+          <mxGeometry height="28" width="230" y="86" as="geometry" />
+        </mxCell>
+        <mxCell id="dash_high" parent="dash_hdr" style="text;html=1;align=left;verticalAlign=middle;spacingLeft=4;fontSize=11;" value="     high_severity (INT)" vertex="1">
+          <mxGeometry height="28" width="230" y="114" as="geometry" />
+        </mxCell>
+        <mxCell id="dash_med" parent="dash_hdr" style="text;html=1;align=left;verticalAlign=middle;spacingLeft=4;fontSize=11;" value="     medium_severity (INT)" vertex="1">
+          <mxGeometry height="28" width="230" y="142" as="geometry" />
+        </mxCell>
+        <mxCell id="dash_low" parent="dash_hdr" style="text;html=1;align=left;verticalAlign=middle;spacingLeft=4;fontSize=11;" value="     low_severity (INT)" vertex="1">
+          <mxGeometry height="28" width="230" y="170" as="geometry" />
+        </mxCell>
+        <mxCell id="dash_gen" parent="dash_hdr" style="text;html=1;align=left;verticalAlign=middle;spacingLeft=4;fontSize=11;" value="     generated_at (TIMESTAMP)" vertex="1">
+          <mxGeometry height="28" width="230" y="198" as="geometry" />
+        </mxCell>
+        <mxCell id="cls_hdr" parent="1" style="swimlane;startSize=30;fillColor=#e1d5e7;strokeColor=#9673a6;fontStyle=1;fontSize=13;" value="ATTACK_CLASSIFICATION" vertex="1">
+          <mxGeometry height="230" width="230" x="1010" y="380" as="geometry" />
+        </mxCell>
+        <mxCell id="cls_id" parent="cls_hdr" style="text;html=1;align=left;verticalAlign=middle;spacingLeft=4;fontSize=11;" value="PK  id (INT)" vertex="1">
+          <mxGeometry height="28" width="230" y="30" as="geometry" />
+        </mxCell>
+        <mxCell id="cls_atk" parent="cls_hdr" style="text;html=1;align=left;verticalAlign=middle;spacingLeft=4;fontSize=11;fontStyle=2;" value="FK  attack_id (INT)" vertex="1">
+          <mxGeometry height="28" width="230" y="58" as="geometry" />
+        </mxCell>
+        <mxCell id="cls_cat" parent="cls_hdr" style="text;html=1;align=left;verticalAlign=middle;spacingLeft=4;fontSize=11;fontStyle=2;" value="FK  category_id (INT)" vertex="1">
+          <mxGeometry height="28" width="230" y="86" as="geometry" />
+        </mxCell>
+        <mxCell id="cls_sev" parent="cls_hdr" style="text;html=1;align=left;verticalAlign=middle;spacingLeft=4;fontSize=11;" value="     severity (VARCHAR)" vertex="1">
+          <mxGeometry height="28" width="230" y="114" as="geometry" />
+        </mxCell>
+        <mxCell id="cls_stat" parent="cls_hdr" style="text;html=1;align=left;verticalAlign=middle;spacingLeft=4;fontSize=11;" value="     status (VARCHAR)" vertex="1">
+          <mxGeometry height="28" width="230" y="142" as="geometry" />
+        </mxCell>
+        <mxCell id="cls_clsat" parent="cls_hdr" style="text;html=1;align=left;verticalAlign=middle;spacingLeft=4;fontSize=11;" value="     classified_at (TIMESTAMP)" vertex="1">
+          <mxGeometry height="28" width="230" y="170" as="geometry" />
+        </mxCell>
+        <mxCell id="r1" edge="1" parent="1" source="admin_hdr" style="edgeStyle=orthogonalEdgeStyle;endArrow=ERmanyToOne;startArrow=ERone;exitX=1;exitY=0.5;entryX=0;entryY=0.3;fontSize=10;" target="attacks_hdr" value="1 registers many">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="r2" edge="1" parent="1" source="admin_hdr" style="edgeStyle=orthogonalEdgeStyle;endArrow=ERmanyToOne;startArrow=ERone;exitX=0.5;exitY=1;entryX=0.5;entryY=0;fontSize=10;" target="users_hdr" value="1 registers many">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="r3" edge="1" parent="1" source="users_pass" style="edgeStyle=orthogonalEdgeStyle;endArrow=ERone;startArrow=ERone;exitX=1;exitY=0;entryX=0;entryY=0;fontSize=10;exitDx=0;exitDy=0;" target="dash_hdr" value="1 owns 1">
+          <mxGeometry relative="1" as="geometry">
+            <Array as="points">
+              <mxPoint x="540" y="484" />
+              <mxPoint x="540" y="610" />
+            </Array>
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="r4" edge="1" parent="1" source="attacks_hdr" style="edgeStyle=orthogonalEdgeStyle;endArrow=ERone;startArrow=ERmany;exitX=1;exitY=0.3;entryX=0;entryY=0.5;fontSize=10;" target="cat_hdr" value="many belongs to 1">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="r5" edge="1" parent="1" source="attacks_hdr" style="edgeStyle=orthogonalEdgeStyle;endArrow=ERmanyToOne;startArrow=ERone;exitX=1;exitY=0.7;entryX=0;entryY=0.3;fontSize=10;" target="cls_hdr" value="1 has many">
+          <mxGeometry relative="1" as="geometry">
+            <Array as="points">
+              <mxPoint x="1010" y="448" />
+            </Array>
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="r6" edge="1" parent="1" source="cat_hdr" style="edgeStyle=orthogonalEdgeStyle;endArrow=ERmanyToOne;startArrow=ERone;exitX=0.5;exitY=1;entryX=0.5;entryY=0;fontSize=10;" target="cls_hdr" value="1 classifies many">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="r7" edge="1" parent="1" source="attacks_hdr" style="edgeStyle=orthogonalEdgeStyle;endArrow=ERone;startArrow=ERmany;exitX=0.5;exitY=1;entryX=0.5;entryY=0;fontSize=10;dashed=1;" target="dash_hdr" value="feeds">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="c7agu6HpwE-PoofVOFR2-1" parent="1" style="swimlane;startSize=30;fillColor=#fff2cc;strokeColor=#d6b656;fontStyle=1;fontSize=13;" value="SYSTEM STATUS" vertex="1">
+          <mxGeometry height="60" width="230" x="650" y="110" as="geometry" />
+        </mxCell>
+        <mxCell id="c7agu6HpwE-PoofVOFR2-2" parent="c7agu6HpwE-PoofVOFR2-1" style="text;html=1;align=left;verticalAlign=middle;spacingLeft=4;fontSize=11;" value="update_status" vertex="1">
+          <mxGeometry height="28" width="230" y="30" as="geometry" />
+        </mxCell>
+        <mxCell id="c7agu6HpwE-PoofVOFR2-13" edge="1" parent="1" source="admin_name" style="edgeStyle=orthogonalEdgeStyle;endArrow=ERmanyToOne;startArrow=ERone;exitX=1;exitY=0;entryX=0;entryY=0.5;fontSize=10;exitDx=0;exitDy=0;entryDx=0;entryDy=0;" target="c7agu6HpwE-PoofVOFR2-2" value="1 registers many">
+          <mxGeometry relative="1" as="geometry">
+            <mxPoint x="530" y="110" as="sourcePoint" />
+            <mxPoint x="710" y="212" as="targetPoint" />
+          </mxGeometry>
+        </mxCell>
+      </root>
+    </mxGraphModel>
+  </diagram>
+</mxfile>
