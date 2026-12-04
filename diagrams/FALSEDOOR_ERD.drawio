@@ -1,0 +1,36 @@
+<mxfile host="app.diagrams.net" modified="2026-07-07T00:00:00.000Z" agent="ChatGPT" version="24.7.0">
+  <diagram id="ERD" name="Page-1">
+    <mxGraphModel dx="1200" dy="800" grid="1" gridSize="10" guides="1" tooltips="1" connect="1" arrows="1" fold="1" page="1" pageScale="1" pageWidth="1100" pageHeight="850">
+      <root>
+        <mxCell id="0"/>
+        <mxCell id="1" parent="0"/>
+
+        <mxCell id="admin" value="&lt;b&gt;ADMIN_USER&lt;/b&gt;&lt;hr/&gt;PK user_id&lt;br/&gt;full_name&lt;br/&gt;email&lt;br/&gt;password&lt;br/&gt;status&lt;br/&gt;created_at"
+          style="rounded=0;whiteSpace=wrap;html=1;" vertex="1" parent="1">
+          <mxGeometry x="40" y="120" width="220" height="180" as="geometry"/>
+        </mxCell>
+
+        <mxCell id="attack" value="&lt;b&gt;ATTACK_RECORD&lt;/b&gt;&lt;hr/&gt;PK attack_id&lt;br/&gt;attack_type&lt;br/&gt;attack_datetime&lt;br/&gt;severity&lt;br/&gt;status&lt;br/&gt;description&lt;br/&gt;FK created_by&lt;br/&gt;created_at"
+          style="rounded=0;whiteSpace=wrap;html=1;" vertex="1" parent="1">
+          <mxGeometry x="420" y="80" width="260" height="230" as="geometry"/>
+        </mxCell>
+
+        <mxCell id="system" value="&lt;b&gt;SYSTEM_STATUS&lt;/b&gt;&lt;hr/&gt;PK status_id&lt;br/&gt;current_status&lt;br/&gt;updated_at&lt;br/&gt;FK updated_by"
+          style="rounded=0;whiteSpace=wrap;html=1;" vertex="1" parent="1">
+          <mxGeometry x="420" y="380" width="260" height="160" as="geometry"/>
+        </mxCell>
+
+        <mxCell id="e1" value="1 : N creates"
+          style="endArrow=none;html=1;" edge="1" parent="1" source="admin" target="attack">
+          <mxGeometry relative="1" as="geometry"/>
+        </mxCell>
+
+        <mxCell id="e2" value="1 : N updates"
+          style="endArrow=none;html=1;" edge="1" parent="1" source="admin" target="system">
+          <mxGeometry relative="1" as="geometry"/>
+        </mxCell>
+
+      </root>
+    </mxGraphModel>
+  </diagram>
+</mxfile>
